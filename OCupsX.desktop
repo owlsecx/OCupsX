@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OCupsX
+Comment=CUPS printing-service configuration security auditor
+Exec=OCupsX
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OScan;
+Keywords=OCupsX;owlsec;security;cups;cupsd;printing;ipp;631;cups-browsed;printers;audit;
+StartupNotify=true
